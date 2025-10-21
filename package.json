@@ -1,0 +1,30 @@
+{
+  "name": "accuknox-user-management-tests1",
+  "version": "1.0.0",
+  "description": "OrangeHRM User Management E2E Tests with Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:login": "playwright test tests/01-login.spec.ts",
+    "test:add-user": "playwright test tests/02-add-user.spec.ts",
+    "test:search-user": "playwright test tests/03-search-user.spec.ts",
+    "test:edit-user": "playwright test tests/04-edit-user.spec.ts",
+    "test:validate": "playwright test tests/05-validate-updates.spec.ts",
+    "test:delete-user": "playwright test tests/06-delete-user.spec.ts",
+    "test:e2e": "playwright test tests/user-management-e2e.spec.ts",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:safari": "playwright test --project=webkit"
+  },
+  "keywords": ["playwright", "e2e", "testing", "orangehrm"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
